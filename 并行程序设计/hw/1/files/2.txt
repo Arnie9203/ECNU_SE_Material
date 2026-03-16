@@ -1,0 +1,6 @@
+2The 2results 2demonstrate 2the 2effectiveness 2of 2these 
+2methods 2highway 2roundabout 2scenario 2for 2various 2driving 
+2conditions 2and 2their 2potential 2for 2future 2applications 2in 
+2autonomous 2driving 2In 2this 2paper 2dual 2critic 2based 2DRL 2approaches 
+2SAC 2Further 2research 2is 2needed 2to 2optimize 2these 2methods 2and 2TD3 2are 
+2applied 2for 2driving 2in 2the 2parking 2lot 2and 2on 2and 2validate 2them 2in 2real-world 2scenarios

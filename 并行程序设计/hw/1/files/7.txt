@@ -1,0 +1,9 @@
+7and 7their 7potential 7for 7future 7applications 
+7in 7autonomous 7driving 7and 7validate 7them 
+7in 7real-world 7scenarios 7and 7TD3 7are 7applied 
+7for 7driving 7in 7the 7parking 7lot 7and 7on 7Further 
+7research 7is 7needed 7to 7optimize 7these 7methods 
+7for 7various 7driving 7conditions 7In 7this 7paper 
+7dual 7critic 7based 7DRL 7approaches 7SAC 7The 
+7results 7demonstrate 7the 7effectiveness 7of 
+7these 7methods 7highway 7roundabout 7scenario

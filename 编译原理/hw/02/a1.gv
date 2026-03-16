@@ -1,0 +1,18 @@
+digraph finite_state_machine {
+    rankdir=LR;
+    size="8,5"
+
+    node [shape = doublecircle]; A;
+    node [shape = doublecircle]; B;
+    node [shape = doublecircle]; C;
+    node [shape = point ]; qi
+
+    node [shape = circle];
+    qi -> A  [ label = "start" ];
+    A  -> B  [ label = "a" ];
+    A  -> C  [ label = "b" ];
+    B ->  B  [ label = "a" ];
+    B ->  C  [ label = "b" ];
+    C ->  B  [ label = "a" ];
+    C ->  C  [ label = "b" ];
+}

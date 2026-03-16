@@ -1,0 +1,8 @@
+1and 1their 1potential 1for 1future 1applications 
+1in 1autonomous 1driving 1and 1validate 1them 1in 
+1real-world 1scenarios 1for 1various 1driving 1conditions 
+1Further 1research 1is 1needed 1to 1optimize 1these 1methods 
+1and 1TD3 1are 1applied 1for 1driving 1in 1the 1parking 
+1lot 1and 1on 1highway 1roundabout 
+1scenario 1The 1results 1demonstrate 1the 1effectiveness 
+1of 1these 1methods 1In 1this 1paper 1dual 1critic 1based 1DRL 1approaches 1SAC

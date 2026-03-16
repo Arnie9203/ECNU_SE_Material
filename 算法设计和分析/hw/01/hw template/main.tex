@@ -1,0 +1,127 @@
+%!TEX program = xelatex
+\documentclass{article}  
+\usepackage[UTF8]{ctex}  
+ 
+\usepackage[margin=1in]{geometry} 
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{algorithm}
+\usepackage[noend]{algpseudocode}
+ 
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+
+
+
+
+%%%%For macos users, please enable below commands to support chinese characters. If the fonts are not installed in your system, please install them first.
+%\setCJKmainfont{Kaiti TC Regular}
+%\setCJKsansfont{Songti TC Regular}
+%\setCJKmonofont{Heiti TC Regular}
+ 
+\newenvironment{theorem}[2][Theorem]{\begin{trivlist}
+\item[\hskip \labelsep {\bfseries #1}\hskip \labelsep {\bfseries #2.}]}{\end{trivlist}}
+\newenvironment{lemma}[2][Lemma]{\begin{trivlist}
+\item[\hskip \labelsep {\bfseries #1}\hskip \labelsep {\bfseries #2.}]}{\end{trivlist}}
+\newenvironment{exercise}[2][Exercise]{\begin{trivlist}
+\item[\hskip \labelsep {\bfseries #1}\hskip \labelsep {\bfseries #2.}]}{\end{trivlist}}
+\newenvironment{reflection}[2][Reflection]{\begin{trivlist}
+\item[\hskip \labelsep {\bfseries #1}\hskip \labelsep {\bfseries #2.}]}{\end{trivlist}}
+\newenvironment{proposition}[2][Proposition]{\begin{trivlist}
+\item[\hskip \labelsep {\bfseries #1}\hskip \labelsep {\bfseries #2.}]}{\end{trivlist}}
+\newenvironment{corollary}[2][Corollary]{\begin{trivlist}
+\item[\hskip \labelsep {\bfseries #1}\hskip \labelsep {\bfseries #2.}]}{\end{trivlist}}
+ 
+\begin{document}
+ 
+% --------------------------------------------------------------
+%                         Start here
+% --------------------------------------------------------------
+ 
+%\renewcommand{\qedsymbol}{\filledbox}
+ 
+\title{The First Homework  | 第一次作业}
+\author{Your Name}
+ 
+\maketitle
+
+\section{Problem 1}
+
+\begin{theorem}{x.yz} %You can use theorem, proposition, exercise, or reflection here.  Modify x.yz to be whatever number you are proving
+Delete this text and write theorem statement here.
+\end{theorem}
+
+\subsection{Part 1a}
+\subsubsection{Part 1ai}
+
+\begin{proof}
+Blah, blah, blah.  Here is an example of the \texttt{align} environment:
+%Note 1: The * tells LaTeX not to number the lines.  If you remove the *, be sure to remove it below, too.
+%Note 2: Inside the align environment, you do not want to use $-signs.  The reason for this is that this is already a math environment. This is why we have to include \text{} around any text inside the align environment.
+\begin{align*}
+\sum_{i=1}^{k+1}i & = \left(\sum_{i=1}^{k}i\right) +(k+1)\\ 
+& = \frac{k(k+1)}{2}+k+1 & (\text{by inductive hypothesis})\\
+& = \frac{k(k+1)+2(k+1)}{2}\\
+& = \frac{(k+1)(k+2)}{2}\\
+& = \frac{(k+1)((k+1)+1)}{2}.
+\end{align*}
+\end{proof}
+ 
+\begin{proposition}{x.yz}
+Let $n\in \Z$.  
+\end{proposition}
+ 
+\begin{proof}[Counterexample.]%Whatever you put in the square brackets will be the label for the block of text to follow in the proof environment.
+Here's why this theorem isn't true.
+\end{proof}
+
+I loved Algorithm Design for the following reasons:
+\begin{enumerate}
+\item It taught me to think algorithmically.
+\item The instructor was really good.
+\end{enumerate}
+
+Also because
+\begin{itemize}
+\item It helped me with my interviews
+\end{itemize}
+
+Here is a table:
+
+\begin{tabular}{c | c}
+I & love \\ \hline
+Algorithm & Design
+\end{tabular}
+
+And a matrix:
+
+$$\begin{bmatrix}
+1 & 2 & 3 \\
+4 & 5 & 6
+\end{bmatrix}$$
+
+And an algorithm:
+
+\begin{algorithm}
+\caption{Euclid's algorithm}\label{alg:euclid}
+\begin{algorithmic}[1]
+\Procedure{Euclid}{$a,b$}\Comment{The g.c.d. of a and b}
+\State $r\gets a\bmod b$
+\While{$r\not=0$}\Comment{We have the answer if r is 0}
+\State $a\gets b$
+\State $b\gets r$
+\State $r\gets a\bmod b$
+\EndWhile\label{euclidendwhile}
+\State \textbf{return} $b$\Comment{The gcd is b}
+\EndProcedure
+\end{algorithmic}
+\end{algorithm}
+
+And a puppy:
+
+\includegraphics[scale=0.75]{puppy.jpg}
+
+% To comment out your stuff, use the percent sign
+
+\end{document}

@@ -1,0 +1,1 @@
+/usr/bin/cc -rdynamic CMakeFiles/tcp_server_mt.dir/tcp_server_mt.c.o -o tcp_server_mt 
